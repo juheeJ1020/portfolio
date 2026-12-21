@@ -128,3 +128,10 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Astro
+.astro/
+
+# Not published yet
+projectsFromSchool/
+숨긴-프로젝트/

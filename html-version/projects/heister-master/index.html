@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="두 플레이어가 CCTV와 경비를 피해 빼앗긴 것을 되찾아 오는 2D 협동 잠입 게임의 컨셉 디자인입니다."
+    />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <title>Heister Master — 장주희</title>
+    <link rel="stylesheet" href="../../css/fonts.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../index.html">장주희</a>
+      <nav aria-label="주요 메뉴">
+        <ul>
+          <li><a href="../../projects/index.html" aria-current="page">프로젝트</a></li>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../en/projects/heister-master/index.html"
+              hreflang="en"
+              lang="en"
+              data-lang-switch=""
+              >English</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="project">
+        <div class="container">
+          <a class="back-link" href="../../projects/index.html">← 모든 프로젝트</a>
+          <header class="project-head">
+            <div>
+              <div class="tag-list">
+                <a class="tag" data-tag="Design" href="../../projects/index.html?tag=Design">Design</a>
+              </div>
+              <h1 lang="ko">Heister Master</h1>
+              <p class="lead" lang="ko">
+                두 플레이어가 CCTV와 경비를 피해 빼앗긴 것을 되찾아 오는 2D 협동 잠입 게임의 컨셉
+                디자인입니다.
+              </p>
+            </div>
+            <div class="project-cover">
+              <div class="project-cover-frame">
+                <img
+                  src="../../images/map.webp"
+                  alt="CCTV와 경비의 시야 범위가 표시된 게임 맵"
+                  loading="eager"
+                  decoding="async"
+                  width="1600"
+                  height="1052"
+                />
+              </div>
+            </div>
+          </header>
+        </div>
+        <div class="project-meta-band">
+          <dl class="project-meta container">
+            <div>
+              <dt>날짜</dt>
+              <dd><time datetime="2024-05-01T00:00:00.000Z">2024.05</time></dd>
+            </div>
+            <div>
+              <dt>수업</dt>
+              <dd lang="ko">ARIN3640 Games and Play</dd>
+            </div>
+            <div>
+              <dt>팀</dt>
+              <dd lang="ko">3인 팀</dd>
+            </div>
+            <div>
+              <dt>역할</dt>
+              <dd lang="ko">게임 컨셉, 메커닉, 내러티브 기획</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="project-body">
+          <div class="container">
+            <div class="prose" lang="ko">
+              <p>구현 전 단계의 게임 디자인 컨셉입니다. 팀원들과 파트를 나눠 함께 기획했습니다.</p>
+              <h2 id="컨셉">컨셉</h2>
+              <p>
+                두 플레이어가 각자 특수 능력을 가진 캐릭터를 골라, 의뢰인이 빼앗긴 것을 은행과 박물관에서
+                되찾아 옵니다. 부패한 은행과 약탈된 전시품이라는 로빈 후드식 이야기를 더해, 범죄 게임에
+                정의라는 동기를 넣었습니다.
+              </p>
+              <p>
+                <img
+                  alt="경비가 잠시 고개를 돌린 사이 두 플레이어가 지나가는 장면"
+                  loading="lazy"
+                  decoding="async"
+                  width="780"
+                  height="579"
+                  src="../../images/in-game.webp"
+                />
+              </p>
+              <h2 id="디자인-결정">디자인 결정</h2>
+              <ul>
+                <li>
+                  <strong>두 번의 기회:</strong> 처음 발각되면 경고만 뜨고, 다른 플레이어가 미끼를 놓아 동료를
+                  구할 수 있습니다. 두 번째 발각되면 게임이 끝납니다. 혼자서는 해결할 수 없게 만들어 협력이
+                  필요하도록 했습니다.
+                </li>
+                <li>
+                  <strong>시간 압박:</strong> 시간이 지날수록 해가 떠서 화면이 밝아지고 숨을 곳이 줄어듭니다.
+                  시계만이 아니라 화면 자체로 남은 시간을 느끼게 했습니다.
+                </li>
+                <li>
+                  <strong>필름 누아르 분위기:</strong> 낮은 조명과 강한 명암 대비로 긴장감을 만들었습니다.
+                </li>
+                <li>
+                  <strong>MDA 프레임워크:</strong> 경고음과 붉은 화면, 2인 협력, 들키지 않는 도전이라는 세
+                  가지 경험을 기준으로 메커닉을 정리했습니다.
+                </li>
+              </ul>
+              <p>
+                <img
+                  alt="발각되었을 때 나오는 마지막 경고 화면"
+                  loading="lazy"
+                  decoding="async"
+                  width="560"
+                  height="734"
+                  src="../../images/warning.webp"
+                />
+              </p>
+              <h2 id="비판적으로-본-약점">비판적으로 본 약점</h2>
+              <p>
+                범죄를 미화할 수 있다는 윤리적 우려와, 실패할수록 어려워지는 구조 때문에 중간에 포기할 수
+                있다는 점을 약점으로 분석했습니다. 플레이어끼리 소통할 방법도 기획 단계에서 부족했던
+                부분입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="container">
+        <a class="next-project" href="../../projects/campus-connect/index.html"
+          ><span>다음 프로젝트</span><strong lang="ko">Campus Connect →</strong></a
+        >
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 장주희</small>
+      </div>
+    </footer>
+    <script src="../../js/reveal.js"></script>
+  </body>
+</html>

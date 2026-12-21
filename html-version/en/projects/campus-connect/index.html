@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A keyring device that lets female students walking alone at night call campus security with two button presses, with an interface for security officers."
+    />
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+    <title>Campus Connect — Juhee Jang</title>
+    <link rel="stylesheet" href="../../../css/fonts.css" />
+    <link rel="stylesheet" href="../../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../../en/index.html">Juhee Jang</a>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="../../../en/projects/index.html" aria-current="page">Projects</a></li>
+          <li><a href="../../../en/about/index.html">About</a></li>
+          <li><a href="../../../en/contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../../projects/campus-connect/index.html"
+              hreflang="ko"
+              lang="ko"
+              data-lang-switch=""
+              >한국어</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="project">
+        <div class="container">
+          <a class="back-link" href="../../../en/projects/index.html">← All projects</a>
+          <header class="project-head">
+            <div>
+              <div class="tag-list">
+                <a class="tag" data-tag="Code" href="../../../en/projects/index.html?tag=Code">Code</a
+                ><a class="tag" data-tag="Design" href="../../../en/projects/index.html?tag=Design">Design</a>
+              </div>
+              <h1 lang="en">Campus Connect</h1>
+              <p class="lead" lang="en">
+                A keyring device that lets female students walking alone at night call campus security with
+                two button presses, with an interface for security officers.
+              </p>
+            </div>
+            <div class="project-cover">
+              <div class="project-cover-frame">
+                <img
+                  src="../../../images/cover-2.webp"
+                  alt="A hand holding the Campus Connect device with its light on"
+                  loading="eager"
+                  decoding="async"
+                  width="1600"
+                  height="1000"
+                />
+              </div>
+            </div>
+          </header>
+        </div>
+        <div class="project-meta-band">
+          <dl class="project-meta container">
+            <div>
+              <dt>Date</dt>
+              <dd><time datetime="2022-10-01T00:00:00.000Z">2022.10</time></dd>
+            </div>
+            <div>
+              <dt>Course</dt>
+              <dd lang="en">DECO3200</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd lang="en">Team of 4</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd lang="en">
+                User research, user testing, concept generation, documentation, video production,
+                implementation support
+              </dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd lang="en">Arduino, Processing, Blender, Figma, Miro</dd>
+            </div>
+            <div>
+              <dt>Links</dt>
+              <dd lang="en">
+                <a
+                  href="https://www.figma.com/file/6MmoMfXJRZ9TLZjoEREisY/deco3200-app?node-id=128%3A145"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Figma design file ↗</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div class="project-body">
+          <div class="container">
+            <div class="prose" lang="en">
+              <h2 id="the-problem">The problem</h2>
+              <p>
+                According to the UN’s 2022 Sustainable Development Goals report, the proportion of women who
+                feel safe walking alone in their neighbourhood at night is on average 10 percentage points
+                lower than that of men. Working from UN Goal 16, ‘Peace, justice and strong institutions’, our
+                team set out to help female students aged 18 to 30
+                <strong>move around campus at night with peace of mind</strong>.
+              </p>
+              <h2 id="my-role">My role</h2>
+              <p>
+                The four of us divided the work and collaborated closely. I worked on user research and
+                testing, concept generation, documentation and the promotional video, and supported the build
+                of the prototype.
+              </p>
+              <h2 id="research">Research</h2>
+              <p>
+                After reviewing literature and existing products, we ran a survey with 33 responses and 12
+                interviews. Existing products had issues with cost, phone compatibility and reliance on
+                smartphones, which made them a poor fit for asking for help discreetly.
+              </p>
+              <p>This led to four criteria:</p>
+              <ul>
+                <li>Quick, unnoticeable interaction</li>
+                <li>Protection against accidental false alarms</li>
+                <li>A natural fit in daily life</li>
+                <li>A way to actually seek help, not just a notification</li>
+              </ul>
+              <h2 id="key-decisions">Key decisions</h2>
+              <h3 id="from-badge-to-keyring">From badge to keyring</h3>
+              <p>
+                We built four concepts, SensorBeats, Hand in Safety, CeeCee and Campus Connect, and tested
+                them with five participants. Preferences were tied, so we used a decision matrix, which
+                pointed to Campus Connect.
+              </p>
+              <p>
+                It began as a university logo badge that helped students recognise each other. But
+                participants were uncomfortable being visible at night and didn’t want to display their
+                university. Together with tutor feedback, this moved us to a
+                <strong>logo-free keyring panic button</strong> connected directly to campus security.
+              </p>
+              <p>
+                <img
+                  alt="Mid-fidelity prototype made with a LilyPad board, plastic and a carabiner"
+                  loading="lazy"
+                  decoding="async"
+                  width="739"
+                  height="737"
+                  src="../../../images/mid-fidelity-2.webp"
+                />
+              </p>
+              <h3 id="buttons-you-can-tell-apart-in-the-dark">Buttons you can tell apart in the dark</h3>
+              <p>
+                In mid-fidelity testing, participants said they might press any button in a panic. So we made
+                the emergency button larger and red, with an etched symbol you can feel, and it takes two
+                presses to trigger, which guards against accidents. In the next round, participants said they
+                could tell the buttons apart by size and colour, even when imagining they couldn’t see them.
+              </p>
+              <p>
+                <img
+                  alt="3D printed device on the left, and its interior with the LilyPad and buttons on the right"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="696"
+                  src="../../../images/housing-2.webp"
+                />
+              </p>
+              <h3 id="showing-progress-through-light">Showing progress through light</h3>
+              <p>
+                Pressing the button makes the white light pulse, and it turns blue once security is
+                dispatched. Participants said they felt more secure knowing help was coming, without taking
+                out a phone.
+              </p>
+              <p>
+                <img
+                  alt="The device with its regular light on, and with the blue dispatch light on"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="552"
+                  src="../../../images/light-states.webp"
+                />
+              </p>
+              <h3 id="interface-for-security-officers">Interface for security officers</h3>
+              <p>
+                We designed screens for seeing a student’s location on a map when an alert arrives,
+                dispatching an officer and tracking an active case. The desktop interface was built in
+                Processing and connected to the device’s button.
+              </p>
+              <p>
+                <img
+                  alt="Security interface showing a help alert on a map"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="634"
+                  src="../../../images/alert-screen.webp"
+                />
+              </p>
+              <p>
+                <img
+                  alt="Screen tracking the route of a dispatched officer"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="650"
+                  src="../../../images/track-screen.webp"
+                />
+              </p>
+              <h2 id="the-build">The build</h2>
+              <ul>
+                <li>
+                  <strong>Device:</strong> The buttons and light behaviour were coded in Arduino on a LilyPad+
+                  board.
+                </li>
+                <li>
+                  <strong>Housing:</strong> The case was modelled in Blender and 3D printed. In the first
+                  print the buttons were 1mm too large and stayed pressed when the lid closed, so we rescaled
+                  them.
+                </li>
+              </ul>
+              <p>
+                <img
+                  alt="3D model of the housing and internal structure, made in Blender"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="497"
+                  src="../../../images/blender-model.webp"
+                />
+              </p>
+              <h2 id="limitations-and-next-steps">Limitations and next steps</h2>
+              <p>
+                The most important criticism came in the final round of testing: the light could
+                <strong>draw the attention of a potential attacker and escalate the situation</strong>. That
+                conflicts with our original criterion of staying unnoticed, so it’s the first thing I would
+                redesign.
+              </p>
+              <ul>
+                <li>
+                  <strong>Prototype limits:</strong> The coin cell battery drained quickly, so we tested with
+                  external power. There’s no Bluetooth, so the security interface was connected by cable, and
+                  sending GPS location remained a concept rather than a working feature.
+                </li>
+                <li>
+                  <strong>Not implemented:</strong> We didn’t get to coding the cancel function for false
+                  alarms.
+                </li>
+                <li>
+                  <strong>Scope:</strong> Participants wanted protection to extend to their commute home.
+                </li>
+                <li>
+                  <strong>More testing:</strong> It still needs validating with more students and with real
+                  campus security officers.
+                </li>
+              </ul>
+              <section class="project-video">
+                <h2 lang="en">Promotional video</h2>
+                <video
+                  controls=""
+                  preload="none"
+                  playsinline=""
+                  poster="../../../videos/campus-connect-poster.jpg"
+                  src="../../../videos/campus-connect.mp4"
+                >
+                  <a href="../../../videos/campus-connect.mp4">Promotional video</a>
+                </video>
+              </section>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="container">
+        <a class="next-project" href="../../../en/projects/smart-bed/index.html"
+          ><span>Next project</span><strong lang="en">Smart Bed →</strong></a
+        >
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 Juhee Jang</small>
+      </div>
+    </footer>
+    <script src="../../../js/reveal.js"></script>
+  </body>
+</html>

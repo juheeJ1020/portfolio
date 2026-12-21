@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="밤에 혼자 캠퍼스를 걷는 여학생이 버튼 두 번으로 캠퍼스 보안 요원을 부를 수 있는 키링 기기와 보안 요원용 화면입니다."
+    />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <title>Campus Connect — 장주희</title>
+    <link rel="stylesheet" href="../../css/fonts.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../index.html">장주희</a>
+      <nav aria-label="주요 메뉴">
+        <ul>
+          <li><a href="../../projects/index.html" aria-current="page">프로젝트</a></li>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../en/projects/campus-connect/index.html"
+              hreflang="en"
+              lang="en"
+              data-lang-switch=""
+              >English</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="project">
+        <div class="container">
+          <a class="back-link" href="../../projects/index.html">← 모든 프로젝트</a>
+          <header class="project-head">
+            <div>
+              <div class="tag-list">
+                <a class="tag" data-tag="Code" href="../../projects/index.html?tag=Code">Code</a
+                ><a class="tag" data-tag="Design" href="../../projects/index.html?tag=Design">Design</a>
+              </div>
+              <h1 lang="ko">Campus Connect</h1>
+              <p class="lead" lang="ko">
+                밤에 혼자 캠퍼스를 걷는 여학생이 버튼 두 번으로 캠퍼스 보안 요원을 부를 수 있는 키링 기기와
+                보안 요원용 화면입니다.
+              </p>
+            </div>
+            <div class="project-cover">
+              <div class="project-cover-frame">
+                <img
+                  src="../../images/cover-2.webp"
+                  alt="불빛이 켜진 Campus Connect 기기를 손에 들고 있는 모습"
+                  loading="eager"
+                  decoding="async"
+                  width="1600"
+                  height="1000"
+                />
+              </div>
+            </div>
+          </header>
+        </div>
+        <div class="project-meta-band">
+          <dl class="project-meta container">
+            <div>
+              <dt>날짜</dt>
+              <dd><time datetime="2022-10-01T00:00:00.000Z">2022.10</time></dd>
+            </div>
+            <div>
+              <dt>수업</dt>
+              <dd lang="ko">DECO3200</dd>
+            </div>
+            <div>
+              <dt>팀</dt>
+              <dd lang="ko">4인 팀</dd>
+            </div>
+            <div>
+              <dt>역할</dt>
+              <dd lang="ko">사용자 리서치, 사용자 테스트, 컨셉 도출, 문서화, 영상 제작, 구현 지원</dd>
+            </div>
+            <div>
+              <dt>도구</dt>
+              <dd lang="ko">Arduino, Processing, Blender, Figma, Miro</dd>
+            </div>
+            <div>
+              <dt>링크</dt>
+              <dd lang="ko">
+                <a
+                  href="https://www.figma.com/file/6MmoMfXJRZ9TLZjoEREisY/deco3200-app?node-id=128%3A145"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Figma 디자인 파일 ↗</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div class="project-body">
+          <div class="container">
+            <div class="prose" lang="ko">
+              <h2 id="문제">문제</h2>
+              <p>
+                UN의 2022년 지속가능발전목표 보고서에 따르면, 동네에서 밤에 혼자 걸을 때 안전하다고 느끼는
+                여성의 비율은 남성보다 평균 10퍼센트포인트 낮습니다. 저희 팀은 UN 목표 16 ’평화, 정의, 강력한
+                제도’를 바탕으로, 18~30세 여학생이
+                <strong>밤에도 마음 편히 캠퍼스를 다닐 수 있도록</strong> 돕는 기기를 만들기로 했습니다.
+              </p>
+              <h2 id="역할">역할</h2>
+              <p>
+                네 명이 역할을 나눠 협력했습니다. 저는 사용자 리서치와 테스트, 컨셉 도출, 문서화, 홍보 영상
+                제작을 맡았고, 프로토타입 구현을 도왔습니다.
+              </p>
+              <h2 id="리서치">리서치</h2>
+              <p>
+                문헌과 시중 제품을 조사한 뒤 설문 33건과 인터뷰 12건을 직접 진행했습니다. 기존 제품은 가격,
+                휴대폰 호환성, 스마트폰 의존이라는 문제가 있어 조용히 도움을 요청해야 하는 상황에 잘 맞지
+                않았습니다.
+              </p>
+              <p>여기서 나온 기준은 네 가지였습니다.</p>
+              <ul>
+                <li>눈에 띄지 않게 빠르게 조작할 수 있을 것</li>
+                <li>실수로 눌러 생기는 오작동을 막을 것</li>
+                <li>일상에 자연스럽게 녹아들 것</li>
+                <li>알림으로 끝나지 않고 실제로 도움을 요청할 방법이 있을 것</li>
+              </ul>
+              <h2 id="핵심-결정">핵심 결정</h2>
+              <h3 id="배지에서-키링으로">배지에서 키링으로</h3>
+              <p>
+                SensorBeats, Hand in Safety, CeeCee, Campus Connect 네 가지 컨셉을 만들어 5명과
+                테스트했습니다. 선호도가 동률로 나와 의사결정 매트릭스로 Campus Connect를 골랐습니다.
+              </p>
+              <p>
+                처음에는 학생끼리 서로 알아보는 대학 로고 배지였습니다. 그런데 참가자들은 밤에 눈에 띄는 것을
+                불편해했고 소속 대학이 드러나는 것도 원하지 않았습니다. 튜터 피드백까지 반영해, 로고를 없앤
+                <strong>키링형 비상 버튼</strong>으로 방향을 바꾸고 캠퍼스 보안 요원과 직접 연결했습니다.
+              </p>
+              <p>
+                <img
+                  alt="LilyPad 보드와 플라스틱, 카라비너로 만든 중간 단계 프로토타입"
+                  loading="lazy"
+                  decoding="async"
+                  width="739"
+                  height="737"
+                  src="../../images/mid-fidelity-2.webp"
+                />
+              </p>
+              <h3 id="어두워도-구분되는-버튼">어두워도 구분되는 버튼</h3>
+              <p>
+                중간 단계 테스트에서 참가자들은 당황하면 아무 버튼이나 누를 것 같다고 했습니다. 그래서 비상
+                버튼을 더 크고 빨갛게 만들고 손으로 만져 구분되는 표시를 새겼습니다. 오작동을 막기 위해 두 번
+                눌러야 작동하도록 했습니다. 다음 테스트에서는 참가자들이 어두운 상황을 가정해도 크기와 색으로
+                구분할 수 있다고 답했습니다.
+              </p>
+              <p>
+                <img
+                  alt="왼쪽은 3D 프린팅한 기기 외관, 오른쪽은 LilyPad와 버튼이 들어간 내부"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="696"
+                  src="../../images/housing-2.webp"
+                />
+              </p>
+              <h3 id="불빛으로-전하는-진행-상황">불빛으로 전하는 진행 상황</h3>
+              <p>
+                버튼을 누르면 흰 불빛이 깜빡이고, 보안 요원이 출동하면 파란색으로 바뀝니다. 휴대폰을 꺼내지
+                않아도 도움이 오고 있음을 알 수 있어, 참가자들은 더 안심된다고 답했습니다.
+              </p>
+              <p>
+                <img
+                  alt="일반 조명이 켜진 상태와 출동 알림의 파란 불빛이 켜진 상태"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="552"
+                  src="../../images/light-states.webp"
+                />
+              </p>
+              <h3 id="보안-요원용-화면">보안 요원용 화면</h3>
+              <p>
+                알림이 오면 지도에서 학생 위치를 확인하고, 요원을 출동시키고, 진행 중인 사건을 추적하는 화면을
+                설계했습니다. 데스크톱 화면은 Processing으로 구현해 기기의 버튼과 연결했습니다.
+              </p>
+              <p>
+                <img
+                  alt="지도 위에 도움 요청 알림이 표시된 보안 요원용 화면"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="634"
+                  src="../../images/alert-screen.webp"
+                />
+              </p>
+              <p>
+                <img
+                  alt="출동한 요원의 경로를 추적하는 화면"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="650"
+                  src="../../images/track-screen.webp"
+                />
+              </p>
+              <h2 id="제작">제작</h2>
+              <ul>
+                <li><strong>기기:</strong> Arduino로 LilyPad+ 보드의 버튼과 불빛 동작을 코딩했습니다.</li>
+                <li>
+                  <strong>외관:</strong> Blender로 모델링해 3D 프린팅했습니다. 첫 출력에서 버튼이 1mm 커서
+                  뚜껑을 닫으면 눌려 있는 문제가 있어 크기를 다시 조정했습니다.
+                </li>
+              </ul>
+              <p>
+                <img
+                  alt="Blender로 만든 외관과 내부 구조 3D 모델"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="497"
+                  src="../../images/blender-model.webp"
+                />
+              </p>
+              <h2 id="한계와-다음-단계">한계와 다음 단계</h2>
+              <p>
+                마지막 테스트에서 가장 중요한 지적이 나왔습니다. 불빛이 오히려
+                <strong>위협이 되는 사람의 주의를 끌어 상황을 악화시킬 수 있다</strong>는 의견입니다. 눈에
+                띄지 않아야 한다는 처음 기준과 충돌하는 부분이라, 다음에 가장 먼저 다시 설계하고 싶습니다.
+              </p>
+              <ul>
+                <li>
+                  <strong>프로토타입의 한계:</strong> 코인 배터리가 빨리 닳아 테스트 때는 외부 전원을
+                  연결했습니다. 블루투스가 없어서 보안 화면과는 유선으로 연결했고, GPS 위치 전송도 컨셉
+                  단계이며 실제로 구현하지는 않았습니다.
+                </li>
+                <li><strong>구현하지 못한 기능:</strong> 오작동을 취소하는 기능은 코드에 넣지 못했습니다.</li>
+                <li><strong>범위:</strong> 참가자들은 집에 가는 길까지 보호 범위가 넓어지기를 바랐습니다.</li>
+                <li>
+                  <strong>더 할 테스트:</strong> 더 많은 학생과 실제 캠퍼스 보안 요원을 대상으로 검증이
+                  필요합니다.
+                </li>
+              </ul>
+              <section class="project-video">
+                <h2 lang="ko">홍보 영상</h2>
+                <video
+                  controls=""
+                  preload="none"
+                  playsinline=""
+                  poster="../../videos/campus-connect-poster.jpg"
+                  src="../../videos/campus-connect.mp4"
+                >
+                  <a href="../../videos/campus-connect.mp4">홍보 영상</a>
+                </video>
+              </section>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="container">
+        <a class="next-project" href="../../projects/smart-bed/index.html"
+          ><span>다음 프로젝트</span><strong lang="ko">Smart Bed →</strong></a
+        >
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 장주희</small>
+      </div>
+    </footer>
+    <script src="../../js/reveal.js"></script>
+  </body>
+</html>

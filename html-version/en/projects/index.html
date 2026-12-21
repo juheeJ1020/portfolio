@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A list of Code and Design projects." />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <title>Projects. — Juhee Jang</title>
+    <link rel="stylesheet" href="../../css/fonts.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../en/index.html">Juhee Jang</a>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="../../en/projects/index.html" aria-current="page">Projects</a></li>
+          <li><a href="../../en/about/index.html">About</a></li>
+          <li><a href="../../en/contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../projects/index.html"
+              hreflang="ko"
+              lang="ko"
+              data-lang-switch=""
+              >한국어</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="projects-page container">
+        <header class="page-head"><h1>Projects.</h1></header>
+        <!-- JS가 없으면 필터가 동작하지 않으므로 숨긴 채로 두고 전체 목록만 보여줍니다. -->
+        <div class="filter-bar" data-filter-bar="" hidden="">
+          <div class="filters" role="group" aria-label="Filter by tag">
+            <button type="button" class="filter" data-filter="All" aria-pressed="true">
+              All<span class="filter-count">5</span></button
+            ><button type="button" class="filter" data-filter="Code" aria-pressed="false">
+              Code<span class="filter-count">2</span></button
+            ><button type="button" class="filter" data-filter="Design" aria-pressed="false">
+              Design<span class="filter-count">4</span>
+            </button>
+          </div>
+          <p
+            class="filter-status"
+            data-filter-status=""
+            data-count-one="{n} project"
+            data-count-other="{n} projects"
+            aria-live="polite"
+          ></p>
+        </div>
+        <ul class="project-list">
+          <li data-tags="Design">
+            <article class="card" lang="en">
+              <div class="card-text">
+                <p class="card-num">01</p>
+                <h3><a href="../../en/projects/charity-giving-app/index.html">Charity Giving App Redesign</a></h3>
+                <p class="card-summary">
+                  A proposal redesigning a children's charity's giving app for Gen Z, a generation that
+                  cares about children's causes but rarely donates.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2025-05-01T00:00:00.000Z">2025.05</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../../images/screens-2.webp"
+                    alt="App screens for donation goals, friends list, and profile and settings"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="779"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Code">
+            <article class="card" lang="en">
+              <div class="card-text">
+                <p class="card-num">02</p>
+                <h3><a href="../../en/projects/vsas/index.html">VSAS</a></h3>
+                <p class="card-summary">
+                  A team project building a Java desktop app for finding, uploading and managing digital
+                  scrolls, over three Scrum sprints.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Code">Code</span></div>
+                  <time datetime="2024-10-01T00:00:00.000Z">2024.10</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../../images/lofi-1.webp"
+                    alt="Hand-drawn wireframes of the login, main menu and scroll management screens"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="1479"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Design">
+            <article class="card" lang="en">
+              <div class="card-text">
+                <p class="card-num">03</p>
+                <h3><a href="../../en/projects/heister-master/index.html">Heister Master</a></h3>
+                <p class="card-summary">
+                  A concept design for a 2D co-op stealth game where two players avoid cameras and guards to
+                  recover what was taken.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2024-05-01T00:00:00.000Z">2024.05</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../../images/map-2.webp"
+                    alt="Game map showing the fields of view of cameras and guards"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="789"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Code,Design">
+            <article class="card" lang="en">
+              <div class="card-text">
+                <p class="card-num">04</p>
+                <h3><a href="../../en/projects/campus-connect/index.html">Campus Connect</a></h3>
+                <p class="card-summary">
+                  A keyring device that lets female students walking alone at night call campus security with
+                  two button presses, with an interface for security officers.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list">
+                    <span class="tag" data-tag="Code">Code</span
+                    ><span class="tag" data-tag="Design">Design</span>
+                  </div>
+                  <time datetime="2022-10-01T00:00:00.000Z">2022.10</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../../images/cover.webp"
+                    alt="A hand holding the Campus Connect device with its light on"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="750"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Design">
+            <article class="card" lang="en">
+              <div class="card-text">
+                <p class="card-num">05</p>
+                <h3><a href="../../en/projects/smart-bed/index.html">Smart Bed</a></h3>
+                <p class="card-summary">
+                  A smart bed and bedside monitor interface that helps older people with reduced strength and
+                  mobility live independently at home.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2021-11-01T00:00:00.000Z">2021.11</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../../images/bed-warmer-2.webp"
+                    alt="Bed Warmer screen with a temperature bar, timer and bottom navigation"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="835"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <p class="empty" data-filter-empty="" hidden="">No projects with this tag yet.</p>
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 Juhee Jang</small>
+      </div>
+    </footer>
+    <script src="../../js/filter.js"></script>
+    <script src="../../js/reveal.js"></script>
+  </body>
+</html>

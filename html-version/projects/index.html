@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Code와 Design 프로젝트 목록입니다." />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <title>프로젝트. — 장주희</title>
+    <link rel="stylesheet" href="../css/fonts.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header container">
+      <a class="site-name" href="../index.html">장주희</a>
+      <nav aria-label="주요 메뉴">
+        <ul>
+          <li><a href="../projects/index.html" aria-current="page">프로젝트</a></li>
+          <li><a href="../about/index.html">About</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../en/projects/index.html"
+              hreflang="en"
+              lang="en"
+              data-lang-switch=""
+              >English</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="projects-page container">
+        <header class="page-head"><h1>프로젝트.</h1></header>
+        <!-- JS가 없으면 필터가 동작하지 않으므로 숨긴 채로 두고 전체 목록만 보여줍니다. -->
+        <div class="filter-bar" data-filter-bar="" hidden="">
+          <div class="filters" role="group" aria-label="태그로 필터">
+            <button type="button" class="filter" data-filter="All" aria-pressed="true">
+              전체<span class="filter-count">5</span></button
+            ><button type="button" class="filter" data-filter="Code" aria-pressed="false">
+              Code<span class="filter-count">2</span></button
+            ><button type="button" class="filter" data-filter="Design" aria-pressed="false">
+              Design<span class="filter-count">4</span>
+            </button>
+          </div>
+          <p
+            class="filter-status"
+            data-filter-status=""
+            data-count-one="{n}개 프로젝트"
+            data-count-other="{n}개 프로젝트"
+            aria-live="polite"
+          ></p>
+        </div>
+        <ul class="project-list">
+          <li data-tags="Design">
+            <article class="card" lang="ko">
+              <div class="card-text">
+                <p class="card-num">01</p>
+                <h3><a href="../projects/charity-giving-app/index.html">자선단체 기부 앱 리디자인</a></h3>
+                <p class="card-summary">
+                  아이들을 위한 일에 관심이 많지만 기부자로는 드문 Z세대를 위해, 한 아동 자선단체의 기부 앱을 다시 설계한 제안입니다.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2025-05-01T00:00:00.000Z">2025.05</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../images/screens-2.webp"
+                    alt="기부 목표, 친구 목록, 프로필과 설정 앱 화면"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="779"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Code">
+            <article class="card" lang="ko">
+              <div class="card-text">
+                <p class="card-num">02</p>
+                <h3><a href="../projects/vsas/index.html">VSAS</a></h3>
+                <p class="card-summary">
+                  디지털 스크롤을 찾고, 올리고, 관리하는 Java 데스크톱 앱을 Scrum으로 세 번의 스프린트에 걸쳐
+                  만든 팀 프로젝트입니다.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Code">Code</span></div>
+                  <time datetime="2024-10-01T00:00:00.000Z">2024.10</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../images/lofi-1.webp"
+                    alt="로그인, 메인 메뉴, 스크롤 관리 화면을 손으로 그린 와이어프레임"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="1479"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Design">
+            <article class="card" lang="ko">
+              <div class="card-text">
+                <p class="card-num">03</p>
+                <h3><a href="../projects/heister-master/index.html">Heister Master</a></h3>
+                <p class="card-summary">
+                  두 플레이어가 CCTV와 경비를 피해 빼앗긴 것을 되찾아 오는 2D 협동 잠입 게임의 컨셉
+                  디자인입니다.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2024-05-01T00:00:00.000Z">2024.05</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../images/map-2.webp"
+                    alt="CCTV와 경비의 시야 범위가 표시된 게임 맵"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="789"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Code,Design">
+            <article class="card" lang="ko">
+              <div class="card-text">
+                <p class="card-num">04</p>
+                <h3><a href="../projects/campus-connect/index.html">Campus Connect</a></h3>
+                <p class="card-summary">
+                  밤에 혼자 캠퍼스를 걷는 여학생이 버튼 두 번으로 캠퍼스 보안 요원을 부를 수 있는 키링 기기와
+                  보안 요원용 화면입니다.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list">
+                    <span class="tag" data-tag="Code">Code</span
+                    ><span class="tag" data-tag="Design">Design</span>
+                  </div>
+                  <time datetime="2022-10-01T00:00:00.000Z">2022.10</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../images/cover.webp"
+                    alt="불빛이 켜진 Campus Connect 기기를 손에 들고 있는 모습"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="750"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+          <li data-tags="Design">
+            <article class="card" lang="ko">
+              <div class="card-text">
+                <p class="card-num">05</p>
+                <h3><a href="../projects/smart-bed/index.html">Smart Bed</a></h3>
+                <p class="card-summary">
+                  근력과 이동 능력이 줄어든 어르신이 집에서 스스로 생활할 수 있도록 돕는 스마트 침대와 침대 옆
+                  모니터 인터페이스입니다.
+                </p>
+                <div class="card-meta">
+                  <div class="tag-list"><span class="tag" data-tag="Design">Design</span></div>
+                  <time datetime="2021-11-01T00:00:00.000Z">2021.11</time>
+                </div>
+              </div>
+              <div class="card-media">
+                <div class="card-frame">
+                  <img
+                    src="../images/bed-warmer-2.webp"
+                    alt="온도 막대와 타이머, 하단 내비게이션이 있는 Bed Warmer 화면"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="835"
+                  />
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <p class="empty" data-filter-empty="" hidden="">이 태그의 프로젝트는 아직 없습니다.</p>
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 장주희</small>
+      </div>
+    </footer>
+    <script src="../js/filter.js"></script>
+    <script src="../js/reveal.js"></script>
+  </body>
+</html>

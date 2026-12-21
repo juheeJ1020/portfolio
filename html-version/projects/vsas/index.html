@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="디지털 스크롤을 찾고, 올리고, 관리하는 Java 데스크톱 앱을 Scrum으로 세 번의 스프린트에 걸쳐 만든 팀 프로젝트입니다."
+    />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <title>VSAS — 장주희</title>
+    <link rel="stylesheet" href="../../css/fonts.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../index.html">장주희</a>
+      <nav aria-label="주요 메뉴">
+        <ul>
+          <li><a href="../../projects/index.html" aria-current="page">프로젝트</a></li>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../en/projects/vsas/index.html"
+              hreflang="en"
+              lang="en"
+              data-lang-switch=""
+              >English</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="project">
+        <div class="container">
+          <a class="back-link" href="../../projects/index.html">← 모든 프로젝트</a>
+          <header class="project-head">
+            <div>
+              <div class="tag-list">
+                <a class="tag" data-tag="Code" href="../../projects/index.html?tag=Code">Code</a>
+              </div>
+              <h1 lang="ko">VSAS</h1>
+              <p class="lead" lang="ko">
+                디지털 스크롤을 찾고, 올리고, 관리하는 Java 데스크톱 앱을 Scrum으로 세 번의 스프린트에 걸쳐
+                만든 팀 프로젝트입니다.
+              </p>
+            </div>
+            <div class="project-cover">
+              <div class="project-cover-frame">
+                <img
+                  src="../../images/lofi-1-2.webp"
+                  alt="로그인, 메인 메뉴, 스크롤 관리 화면을 손으로 그린 와이어프레임"
+                  loading="eager"
+                  decoding="async"
+                  width="1600"
+                  height="1973"
+                />
+              </div>
+            </div>
+          </header>
+        </div>
+        <div class="project-meta-band">
+          <dl class="project-meta container">
+            <div>
+              <dt>날짜</dt>
+              <dd><time datetime="2024-10-01T00:00:00.000Z">2024.10</time></dd>
+            </div>
+            <div>
+              <dt>수업</dt>
+              <dd lang="ko">SOFT2412 Agile Software Development</dd>
+            </div>
+            <div>
+              <dt>팀</dt>
+              <dd lang="ko">4인 팀</dd>
+            </div>
+            <div>
+              <dt>역할</dt>
+              <dd lang="ko">Product Owner, 개발, UI 설계</dd>
+            </div>
+            <div>
+              <dt>도구</dt>
+              <dd lang="ko">Java, JavaFX, SQLite, JUnit, JaCoCo, Gradle, Jenkins, Git, GitHub, Jira</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="project-body">
+          <div class="container">
+            <div class="prose" lang="ko">
+              <h2 id="개요">개요</h2>
+              <p>
+                VSAS는 사용자가 디지털 스크롤을 검색하고, 올리고, 내려받고, 관리하는 시스템입니다. 튜터를
+                고객으로 삼아 스프린트마다 시연하고 피드백을 받으며 개발했습니다.
+              </p>
+              <ul>
+                <li><strong>계정:</strong> 회원가입과 로그인, bcrypt 비밀번호 해싱, 프로필 수정</li>
+                <li><strong>권한:</strong> 게스트, 일반 사용자, 관리자별로 다른 기능 제공</li>
+                <li>
+                  <strong>스크롤:</strong> 업로드, 수정, 삭제, 다운로드, 조건별 검색, 제한 시간이 있는
+                  미리보기
+                </li>
+                <li><strong>관리자:</strong> 사용자 관리와 업로드·다운로드 통계</li>
+              </ul>
+              <h2 id="역할">역할</h2>
+              <p>
+                <strong>Product Owner</strong>로 제품 백로그를 관리하고 우선순위를 정해 스프린트마다 팀이
+                집중할 기능을 골랐습니다. 동시에 개발에도 참여했습니다.
+              </p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>스프린트</th>
+                    <th>개발</th>
+                    <th>그 외</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>프로필 수정의 데이터베이스 기능, User 클래스 테스트</td>
+                    <td>와이어프레임, 사용자 스토리, 인수 조건</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>프로필 수정 기능</td>
+                    <td>스프린트 목표, 회의록, Git 협업 기록</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>스크롤 이름 중복 검사, 사용자 ID 변경 기능</td>
+                    <td>GitHub 협업과 스프린트 백로그 문서화</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                <img
+                  alt="메인, 관리자, 사용자 목록, 스크롤 관리, 프로필 화면의 와이어프레임"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="1301"
+                  src="../../images/lofi-2.webp"
+                />
+              </p>
+              <h2 id="테스트에-집중한-마지막-스프린트">테스트에 집중한 마지막 스프린트</h2>
+              <p>
+                스프린트 2가 끝났을 때 테스트 커버리지는 명령어 기준 19%, 분기 기준 20%로 낮았습니다. 기능
+                개발을 우선한 결과였습니다. 그래서 스프린트 3은 테스트를 중심에 두고 63개를 새로 작성해 총
+                89개로 늘렸습니다.
+              </p>
+              <p>
+                UI 클래스를 제외한 기준으로 최종 커버리지는 <strong>명령어 95%, 분기 82%</strong>이고, 테스트
+                89개가 모두 통과했습니다. Jenkins에는 75% 기준을 설정했습니다.
+              </p>
+              <p>
+                <img
+                  alt="테스트 89개, 실패 0개, 성공률 100%를 보여주는 JUnit 보고서"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="624"
+                  src="../../images/tests.webp"
+                />
+              </p>
+              <p>
+                <img
+                  alt="클래스별 커버리지를 보여주는 JaCoCo 보고서"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="202"
+                  src="../../images/coverage.webp"
+                />
+              </p>
+              <p>
+                테스트를 쓰는 과정에서 코드도 나아졌습니다. 분기가 많아 테스트하기 어렵던 함수를
+                <code>getCount()</code>와 <code>updateCount()</code>로 나누어 재사용하기 쉽게 만들었습니다.
+              </p>
+              <h2 id="scrum-진행">Scrum 진행</h2>
+              <p>
+                Jira로 백로그와 번다운 차트를 관리했고, 기능마다 브랜치를 나눠 작업했습니다. 스프린트마다
+                Discord로 정기 회의를 했고, 고객 피드백은 다음 스프린트의 백로그에 반영했습니다. 미리보기
+                타이머도 이렇게 추가된 요구사항입니다.
+              </p>
+              <p>
+                <img
+                  alt="스프린트 3의 번다운 차트"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="694"
+                  src="../../images/burndown.webp"
+                />
+              </p>
+              <h2 id="회고에서-배운-점">회고에서 배운 점</h2>
+              <ul>
+                <li>
+                  <strong>빌드 파일 충돌:</strong> <code>git add .</code>로 빌드 결과물까지 올려 충돌이
+                  반복되었습니다. <code>.gitignore</code>를 정리하고, 필요한 파일만 올려야 한다는 것을
+                  배웠습니다.
+                </li>
+                <li>
+                  <strong>중복 코드:</strong> 세 명이 각자 스크롤 목록 함수를 만들어 하나로 합치는 리팩터링을
+                  했습니다. 사용자 스토리 단위로만 일하면 전체 구조가 뒤로 밀리기 쉽습니다.
+                </li>
+                <li>
+                  <strong>계획의 정확도:</strong> 스프린트 도중에 스토리 포인트를 넣어 스프린트 2의 속도
+                  보고서가 부정확했고, 다음 스프린트에서 바로잡았습니다.
+                </li>
+                <li>
+                  <strong>다음에 한다면:</strong> 스프린트를 시작할 때 전체 흐름도를 먼저 그려 각자의 설계
+                  방향을 맞추겠습니다.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="container">
+        <a class="next-project" href="../../projects/heister-master/index.html"
+          ><span>다음 프로젝트</span><strong lang="ko">Heister Master →</strong></a
+        >
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 장주희</small>
+      </div>
+    </footer>
+    <script src="../../js/reveal.js"></script>
+  </body>
+</html>

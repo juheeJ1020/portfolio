@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A team project building a Java desktop app for finding, uploading and managing digital scrolls, over three Scrum sprints."
+    />
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
+    <title>VSAS — Juhee Jang</title>
+    <link rel="stylesheet" href="../../../css/fonts.css" />
+    <link rel="stylesheet" href="../../../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header container">
+      <a class="site-name" href="../../../en/index.html">Juhee Jang</a>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="../../../en/projects/index.html" aria-current="page">Projects</a></li>
+          <li><a href="../../../en/about/index.html">About</a></li>
+          <li><a href="../../../en/contact/index.html">Contact</a></li>
+          <li>
+            <a
+              class="lang-switch"
+              href="../../../projects/vsas/index.html"
+              hreflang="ko"
+              lang="ko"
+              data-lang-switch=""
+              >한국어</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <article class="project">
+        <div class="container">
+          <a class="back-link" href="../../../en/projects/index.html">← All projects</a>
+          <header class="project-head">
+            <div>
+              <div class="tag-list">
+                <a class="tag" data-tag="Code" href="../../../en/projects/index.html?tag=Code">Code</a>
+              </div>
+              <h1 lang="en">VSAS</h1>
+              <p class="lead" lang="en">
+                A team project building a Java desktop app for finding, uploading and managing digital
+                scrolls, over three Scrum sprints.
+              </p>
+            </div>
+            <div class="project-cover">
+              <div class="project-cover-frame">
+                <img
+                  src="../../../images/lofi-1-2.webp"
+                  alt="Hand-drawn wireframes of the login, main menu and scroll management screens"
+                  loading="eager"
+                  decoding="async"
+                  width="1600"
+                  height="1973"
+                />
+              </div>
+            </div>
+          </header>
+        </div>
+        <div class="project-meta-band">
+          <dl class="project-meta container">
+            <div>
+              <dt>Date</dt>
+              <dd><time datetime="2024-10-01T00:00:00.000Z">2024.10</time></dd>
+            </div>
+            <div>
+              <dt>Course</dt>
+              <dd lang="en">SOFT2412 Agile Software Development</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd lang="en">Team of 4</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd lang="en">Product Owner, development, UI planning</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd lang="en">Java, JavaFX, SQLite, JUnit, JaCoCo, Gradle, Jenkins, Git, GitHub, Jira</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="project-body">
+          <div class="container">
+            <div class="prose" lang="en">
+              <h2 id="overview">Overview</h2>
+              <p>
+                VSAS lets users search, upload, download and manage digital scrolls. With our tutor acting as
+                the client, we demonstrated it and gathered feedback every sprint.
+              </p>
+              <ul>
+                <li>
+                  <strong>Accounts:</strong> Registration and login, bcrypt password hashing, profile editing
+                </li>
+                <li><strong>Permissions:</strong> Different features for guests, regular users and admins</li>
+                <li>
+                  <strong>Scrolls:</strong> Upload, edit, delete, download, filtered search and a timed
+                  preview
+                </li>
+                <li><strong>Admin:</strong> User management and upload and download statistics</li>
+              </ul>
+              <h2 id="my-role">My role</h2>
+              <p>
+                As <strong>Product Owner</strong>, I managed and prioritised the product backlog and chose
+                what the team would focus on each sprint. I also contributed to development.
+              </p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sprint</th>
+                    <th>Development</th>
+                    <th>Other</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Database functions for profile updates, User class tests</td>
+                    <td>Wireframes, user stories, acceptance criteria</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Profile update functions</td>
+                    <td>Sprint goals, meeting minutes, Git collaboration notes</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Scroll name duplicate check, changing user IDs</td>
+                    <td>Documenting GitHub collaboration and the sprint backlog</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                <img
+                  alt="Wireframes of the main, admin, user list, scroll management and profile screens"
+                  loading="lazy"
+                  decoding="async"
+                  width="1401"
+                  height="1301"
+                  src="../../../images/lofi-2.webp"
+                />
+              </p>
+              <h2 id="a-final-sprint-focused-on-testing">A final sprint focused on testing</h2>
+              <p>
+                At the end of Sprint 2, test coverage was low at 19% of instructions and 20% of branches,
+                because we had prioritised features. So Sprint 3 centred on testing: we wrote 63 new tests,
+                bringing the total to 89.
+              </p>
+              <p>
+                Excluding UI classes, final coverage reached
+                <strong>95% of instructions and 82% of branches</strong>, with all 89 tests passing. We set a
+                75% threshold in Jenkins.
+              </p>
+              <p>
+                <img
+                  alt="JUnit report showing 89 tests, 0 failures and a 100% success rate"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="624"
+                  src="../../../images/tests.webp"
+                />
+              </p>
+              <p>
+                <img
+                  alt="JaCoCo report showing coverage by class"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="202"
+                  src="../../../images/coverage.webp"
+                />
+              </p>
+              <p>
+                Writing tests improved the code too. A function with many branches that was hard to test was
+                split into <code>getCount()</code> and <code>updateCount()</code>, which are easier to reuse.
+              </p>
+              <h2 id="running-scrum">Running Scrum</h2>
+              <p>
+                We managed the backlog and burndown charts in Jira and worked on a separate branch for each
+                feature. We met regularly on Discord during each sprint, and client feedback went into the
+                next sprint’s backlog. The preview timer was one requirement added this way.
+              </p>
+              <p>
+                <img
+                  alt="Sprint 3 burndown chart"
+                  loading="lazy"
+                  decoding="async"
+                  width="1400"
+                  height="694"
+                  src="../../../images/burndown.webp"
+                />
+              </p>
+              <h2 id="what-i-learned-from-the-retrospectives">What I learned from the retrospectives</h2>
+              <ul>
+                <li>
+                  <strong>Build file conflicts:</strong> Using <code>git add .</code> committed build output
+                  and caused repeated conflicts. We cleaned up <code>.gitignore</code> and learned to stage
+                  only the files we need.
+                </li>
+                <li>
+                  <strong>Duplicate code:</strong> Three of us each wrote a function to list scrolls, so we
+                  refactored them into one. Working only story by story makes it easy to neglect the overall
+                  structure.
+                </li>
+                <li>
+                  <strong>Planning accuracy:</strong> Adding story points mid-sprint made the Sprint 2
+                  velocity report inaccurate, which we corrected in the next sprint.
+                </li>
+                <li>
+                  <strong>Next time:</strong> I would draw an overall flow diagram at the start of each sprint
+                  so everyone’s design decisions line up.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="container">
+        <a class="next-project" href="../../../en/projects/heister-master/index.html"
+          ><span>Next project</span><strong lang="en">Heister Master →</strong></a
+        >
+      </div>
+    </main>
+    <footer class="closing">
+      <div class="closing-inner container">
+        <p class="closing-thanks">Thank you</p>
+        <div class="closing-contact">
+          <a href="mailto:gloryjang1020@gmail.com">gloryjang1020@gmail.com</a>
+        </div>
+        <small>© 2026 Juhee Jang</small>
+      </div>
+    </footer>
+    <script src="../../../js/reveal.js"></script>
+  </body>
+</html>
